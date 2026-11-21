@@ -10,15 +10,20 @@ installs here unchanged.
 
 ## Status and honesty note
 
-This addon is a skeleton. It defines the resource type, the editor
-import plugin, and the speech operation surface, with synthesis delegated
-to a labeled reference provider. **It has not been compiled or run in
-Godot on the machine where it was written, and it has not been tested in
-the Godot editor.** The GDScript is written to be syntactically plausible,
-idiomatic Godot 4 code (an `EditorPlugin` registering an
-`EditorImportPlugin`, a `Resource` subclass, and a `Node` with signals),
-but it must be loaded and tested in a real Godot project before any
-production use.
+This addon defines the resource type, the editor import plugin, and
+the speech operation surface, with synthesis delegated to a labeled
+reference provider. **Verification (2026-11-21):** the importer was run
+headless in Godot 4.3 (official Linux binary) against the example
+package `examples/aries-hilton-reference.voicepack`. The import
+produced a VoiceAsset resource whose identity, credit, license,
+provenance, model status, phoneme to viseme mapping, pronunciations,
+and delivery presets all match the package manifest; the full log is
+in `godot/VERIFICATION.md`. One defect was found and fixed by that
+run: the import plugin did not implement `_get_import_order`, which
+Godot 4.3 requires. The runtime speech surface (VoiceActorSpeaker and
+the reference provider) has not been exercised in an interactive
+editor session; the verification covers the importer and the imported
+resource.
 
 The reference provider produces placeholder synthesis. It is not the
 actor's voice. A package whose `model.status` is `reference` raises a

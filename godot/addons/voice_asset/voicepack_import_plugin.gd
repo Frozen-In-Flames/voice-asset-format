@@ -49,6 +49,15 @@ func _get_priority() -> float:
 	return 1.0
 
 
+## Godot 4.3 requires import plugins to state their import order; the
+## editor logs an error ("Unimplemented _get_import_order in add-on")
+## when the method is absent. Verified headless against Godot 4.3 on
+## 2026-11-21. Zero is the default order: this importer has no
+## dependency on any other importer's output.
+func _get_import_order() -> int:
+	return 0
+
+
 func _import(source_file: String, save_path: String,
 		_options: Dictionary, _platform_variants: Array,
 		_gen_files: Array) -> Error:
