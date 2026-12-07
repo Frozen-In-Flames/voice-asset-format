@@ -195,3 +195,11 @@ section 6.5; reference instance: `examples/recording-script.md` in the
 same repository; corpus naming convention: SPEC section 4.1.2 and
 `examples/corpus/README.md`. Phoneme inventory: ARPAbet, SPEC section 6.1
 and `examples/aries-hilton-reference/phonemes.json`.
+
+## Next step: from recordings to a trained model
+
+Recording is the first stage of the build. The fine-tuning guide in the
+aries-voice-tts repository teaches the rest of the path: segmentation,
+packaging as a voicepack, fine-tuning, checkpoint selection, and loading
+the finished model. Read it here:
+https://github.com/Frozen-In-Flames/aries-voice-tts/blob/main/FINE-TUNING.md
