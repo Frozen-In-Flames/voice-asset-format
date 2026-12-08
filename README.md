@@ -138,6 +138,12 @@ into the manifest without restructuring.
 - `tools/voicepack.py`: the reference command line tool (create,
   validate, inspect), Python standard library only.
 - `tools/test_voicepack.py`: the test suite, including negative controls.
+- `consumer/voicepack_consumer.py`: the reference consumer. It loads a
+  package, validates it, and renders it end to end: text to phonemes
+  from the package's pronunciations, timed segments from the model
+  parameters, formant-synthesis audio at the manifest sample rate,
+  and the viseme track an engine consumes for lip sync. A recorded
+  run is in `demo/`; tests are in `consumer/test_consumer.py`.
 - `examples/`: the example package, its source, its build script, the
   standard corpus script, and the published corpus directory.
 - `unity/`, `unreal/`, `godot/`: the engine importer and runtime
@@ -150,14 +156,19 @@ are complete and tested: the test suite passes, including negative
 controls for corrupted hashes, missing viseme coverage, missing or false
 model status declarations, and corrupted or undeclared corpus files.
 
-The engine packages are skeletons. They define the asset types, importer
-behavior, and speech operation surfaces, with synthesis delegated to a
-labeled reference provider. **None of them has been compiled or run in
-its engine on the machine where it was written.** The Unity C#, Unreal
+The engine packages define the asset types, importer behavior, and
+speech operation surfaces, with synthesis delegated to a labeled
+reference provider. **None of them has been compiled or run in its
+engine on the machine where it was written.** The Unity C#, Unreal
 C++, and GDScript are written to be syntactically plausible and
 idiomatic, and each engine directory states this in its own README. The
-Unreal importer factory is a documented stub that declines imports until
-its ZIP and JSON stages are implemented. The default text analysis in
+Unreal importer factory is implemented in full: it performs the ZIP,
+JSON, and hash stages of the import procedure and validates a package
+check for check against the reference tool before creating its asset,
+and the byte level code it shares with no engine dependency has been
+compiled outside the engine and verified against the reference tool's
+packages. Its Unreal API surface awaits a compile in a real Unreal
+project, as `unreal/README.md` states. The default text analysis in
 each speaker component is minimal: package pronunciations plus a neutral
 vowel fallback, pending a full grapheme to phoneme stage. No trained
 voice model exists yet; producing one from the standard corpus is the

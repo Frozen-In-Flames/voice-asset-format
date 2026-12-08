@@ -1,0 +1,17 @@
+Voice Asset Format consumer: recorded end-to-end run
+Executed Dec 8, 2026.
+
+voice: Aries Hilton (Reference) (reference model)
+segments: 15; duration: 1.42 s at 22050 Hz
+note: reference-model placeholder synthesis; not the actor's voice (SPEC section 7).
+wrote demo/recorded-run.wav
+
+Viseme track (first 8 of 15):
+  F -> FF 0.0 s, 0.09 s
+  R -> RR 0.09 s, 0.08 s
+  OW -> oh 0.17 s, 0.16 s
+  Z -> SS 0.33 s, 0.09 s
+  AH -> aa 0.42 s, 0.11 s
+  N -> nn 0.53 s, 0.08 s
+  sil -> sil 0.61 s, 0.06 s
+  IH -> ih 0.67 s, 0.11 s

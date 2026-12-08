@@ -1,0 +1,97 @@
+{
+ "voice_id": "com.frozeninflames.voices.aries-hilton",
+ "model_status": "reference",
+ "note": "Reference-model placeholder synthesis. Not the actor's voice (SPEC section 7).",
+ "visemes": [
+  {
+   "phoneme": "F",
+   "viseme": "FF",
+   "start_s": 0.0,
+   "duration_s": 0.09
+  },
+  {
+   "phoneme": "R",
+   "viseme": "RR",
+   "start_s": 0.09,
+   "duration_s": 0.08
+  },
+  {
+   "phoneme": "OW",
+   "viseme": "oh",
+   "start_s": 0.17,
+   "duration_s": 0.16
+  },
+  {
+   "phoneme": "Z",
+   "viseme": "SS",
+   "start_s": 0.33,
+   "duration_s": 0.09
+  },
+  {
+   "phoneme": "AH",
+   "viseme": "aa",
+   "start_s": 0.42,
+   "duration_s": 0.11
+  },
+  {
+   "phoneme": "N",
+   "viseme": "nn",
+   "start_s": 0.53,
+   "duration_s": 0.08
+  },
+  {
+   "phoneme": "sil",
+   "viseme": "sil",
+   "start_s": 0.61,
+   "duration_s": 0.06
+  },
+  {
+   "phoneme": "IH",
+   "viseme": "ih",
+   "start_s": 0.67,
+   "duration_s": 0.11
+  },
+  {
+   "phoneme": "N",
+   "viseme": "nn",
+   "start_s": 0.78,
+   "duration_s": 0.08
+  },
+  {
+   "phoneme": "sil",
+   "viseme": "sil",
+   "start_s": 0.86,
+   "duration_s": 0.06
+  },
+  {
+   "phoneme": "F",
+   "viseme": "FF",
+   "start_s": 0.92,
+   "duration_s": 0.09
+  },
+  {
+   "phoneme": "L",
+   "viseme": "nn",
+   "start_s": 1.01,
+   "duration_s": 0.08
+  },
+  {
+   "phoneme": "EY",
+   "viseme": "E",
+   "start_s": 1.09,
+   "duration_s": 0.16
+  },
+  {
+   "phoneme": "M",
+   "viseme": "PP",
+   "start_s": 1.25,
+   "duration_s": 0.08
+  },
+  {
+   "phoneme": "Z",
+   "viseme": "SS",
+   "start_s": 1.33,
+   "duration_s": 0.09
+  }
+ ]
+}
